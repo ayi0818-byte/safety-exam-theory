@@ -840,7 +840,7 @@ let _xdup=null; function xDup(){ if(_xdup) return _xdup; const big=t=>{ t=(t||""
   return _xdup=S; }
 const XTRK={tf:0,single:1,fill:2,multi:3,match:4,calc:5,order:6};
 const KAOSET=k=>({id:"KAO_"+k.id,title:k.var?"變化題 "+k.ex:k.law?"條文挖空 "+k.ex:"考古真題 "+k.ex+"（App 題庫）",cat:"考古真題",topic:k.ex,stem:"",items:[k.it],explain:k.note||"",src:k.src||[]});
-const XUE_URL="https://karatj87-cmd.github.io/safety-exam-theory/";
+const XUE_URL="./index.html";
 function xueBox(set){
   const chs=CHAPMAP[set.topic]||[]; if(!chs.length) return $(`<span></span>`);
   const off=!(window.claude&&window.claude.use);
